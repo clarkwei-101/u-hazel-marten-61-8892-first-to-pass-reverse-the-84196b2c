@@ -1,0 +1,2 @@
+a program writes one text to /output/entry.txt, and the judge compares the entries two at a time.
+
